@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Sign In</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+
+    <div class="container">
+        <form id="signupForm">
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+                <div class="error-message" id="emailError"></div>
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+                <div class="error-message" id="passwordError">sasa</div>
+            </div>
+            <div class="form-group">
+                <button id="signUp" class="signup">Singup</button>
+            </div>
+        </form>
+    </div>
+
+
+    <script src="./js/signin.js"> </script>
+    <script src="./js/db.js"> </script>
+    <script src="./js/validation.js"> </script>
+    </body>
+</html>
